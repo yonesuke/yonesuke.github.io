@@ -25,12 +25,11 @@ extra_javascript = [
 ]
 
 extra_css = [
-  "https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,400&family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho:wght@500;700&display=swap",
   "https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.7/katex.min.css",
-  "stylesheets/extra.css",
 ]
 
 [project.theme]
+# Switch to "classic" if you prefer the exact Material for MkDocs appearance.
 variant = "modern"
 features = [
   "navigation.tabs",
@@ -41,8 +40,6 @@ features = [
   "content.action.view",
   "content.code.annotate",
   "content.code.copy",
-  "content.footnote.tooltips",
-  "content.tooltips",
   "search.highlight",
   "navigation.indexes",
   "navigation.instant",
@@ -50,10 +47,6 @@ features = [
   "navigation.tracking",
   "toc.follow",
 ]
-
-[project.theme.font]
-text = "Inter"
-code = "JetBrains Mono"
 
 [[project.theme.palette]]
 media = "(prefers-color-scheme)"
@@ -63,12 +56,14 @@ toggle.name = "Switch to light mode"
 [[project.theme.palette]]
 media = "(prefers-color-scheme: light)"
 scheme = "default"
+primary = "light green"
 toggle.icon = "lucide/sun"
 toggle.name = "Switch to dark mode"
 
 [[project.theme.palette]]
 media = "(prefers-color-scheme: dark)"
 scheme = "slate"
+primary = "light green"
 toggle.icon = "lucide/moon"
 toggle.name = "Switch to system preference"
 
