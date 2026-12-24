@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    html, body, #plot {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+    }
+  </style>
+  <script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+</head>
+<body>
+  <div id="plot"></div>
+  <script>
+    fetch("./plotly.json")
+      .then((res) => res.json())
+      .then((fig) => {
+        const layout = Object.assign({}, fig.layout, {
+          autosize: true,
+          width: undefined,
+          height: undefined,
+        });
+        Plotly.newPlot("plot", fig.data, layout, { responsive: true });
+      });
+  </script>
+</body>
+</html>
