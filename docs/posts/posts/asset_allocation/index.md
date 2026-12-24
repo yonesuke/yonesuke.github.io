@@ -3,7 +3,6 @@ title: "投資家のポートフォリオ最適化問題"
 date: 2024-01-07
 slug: asset_allocation
 draft: false
-slug: asset_allocation
 categories:
     - Finance
     - Python
@@ -163,9 +162,7 @@ fig.update_layout(
 fig.show()
 ```
 
-```plotly
-{"file_path": "posts/posts/asset_allocation/plotly.json"}
-```
+<iframe src="./plotly.html" width="100%" height="620" frameborder="0"></iframe>
 
 ## まとめ
 plotlyきれい。今後も使っていきたい。
