@@ -1,4 +1,6 @@
 
+
+
 <!doctype html>
 <html lang="en" class="no-js">
   <head>
@@ -6,10 +8,14 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Ryosuke Yoneda's Homepage">
+        <meta name="description" content="Ryosuke Yoneda&#x27;s Homepage">
       
       
         <meta name="author" content="Ryosuke Yoneda">
+      
+      
+        <link rel="canonical" href="https://yonesuke.github.io/posts/category/probability/">
+      
       
       
       
@@ -23,7 +29,7 @@
       
       
       <link rel="icon" href="../../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+      <meta name="generator" content="zensical-0.1.8">
     
     
       
@@ -31,10 +37,16 @@
       
     
     
-      <link rel="stylesheet" href="../../../assets/stylesheets/main.ec1eaa64.min.css">
       
         
-        <link rel="stylesheet" href="../../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      <link rel="stylesheet" href="../../../assets/stylesheets/modern/main.537d608f.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/modern/palette.b60ce83d.min.css">
+      
       
       
 
@@ -48,40 +60,51 @@
         
         
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
-        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,300i,400,400i,500,500i,700,700i%7CJetBrains+Mono:400,400i,700,700i&amp;display=fallback">
+        <style>:root{--md-text-font:"Inter";--md-code-font:"JetBrains Mono"}</style>
       
     
     
       <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.7/katex.min.css">
     
-    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("../../..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce((e,t)=>(e<<5)-e+t.charCodeAt(0),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
     
       
 
     
     
-  </head>
+  <meta property="og:type" content="website" />
+<meta property="og:title" content="Probability - Ryosuke Yoneda&#39;s Homepage" />
+<meta property="og:description" content="Ryosuke Yoneda&#39;s Homepage" />
+<meta property="og:image" content="https://yonesuke.github.io/assets/images/social/posts/category/probability.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:url" content="https://yonesuke.github.io/posts/category/probability/" />
+<meta property="twitter:card" content="summary_large_image" />
+<meta property="twitter:title" content="Probability - Ryosuke Yoneda&#39;s Homepage" />
+<meta property="twitter:description" content="Ryosuke Yoneda&#39;s Homepage" />
+<meta property="twitter:image" content="https://yonesuke.github.io/assets/images/social/posts/category/probability.png" />
+</head>
   
   
     
     
+      
     
     
     
-    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="light-green" data-md-color-accent="indigo">
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
   
     
     <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
     <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
-    <label class="md-overlay" for="__drawer"></label>
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
     <div data-md-component="skip">
-      
-        
-        <a href="#probability" class="md-skip">
-          Skip to content
-        </a>
-      
+      <a href="#__skip" class="md-skip">
+        Skip to content
+      </a>
     </div>
     <div data-md-component="announce">
       
@@ -94,15 +117,16 @@
 
 <header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
   <nav class="md-header__inner md-grid" aria-label="Header">
-    <a href="../../.." title="Ryosuke Yoneda&#39;s Homepage" class="md-header__button md-logo" aria-label="Ryosuke Yoneda's Homepage" data-md-component="logo">
+    <a href="../../.." title="Ryosuke Yoneda&#x27;s Homepage" class="md-header__button md-logo" aria-label="Ryosuke Yoneda's Homepage" data-md-component="logo">
       
   
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 5v16M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg>
 
     </a>
     <label class="md-header__button md-icon" for="__drawer">
       
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-menu" viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"/></svg>
+      <span class="md-visually-hidden">Navigation</span>
     </label>
     <div class="md-header__title" data-md-component="header-title">
       <div class="md-header__ellipsis">
@@ -122,7 +146,43 @@
     </div>
     
       
+        <form class="md-header__option" data-md-component="palette">
+  
     
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-sun-moon" viewBox="0 0 24 24"><path d="M12 2v2M14.837 16.385a6 6 0 1 1-7.223-7.222c.624-.147.97.66.715 1.248a4 4 0 0 0 5.26 5.259c.589-.255 1.396.09 1.248.715M16 12a4 4 0 0 0-4-4M19 5l-1.256 1.256M20 12h2"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="light-green" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_2" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="light-green" data-md-color-accent="indigo"  aria-label="Switch to system preference"  type="radio" name="__palette" id="__palette_2">
+    
+      <label class="md-header__button md-icon" title="Switch to system preference" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-moon" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
     
     
     
@@ -130,57 +190,29 @@
       
         <label class="md-header__button md-icon" for="__search">
           
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+          <span class="md-visually-hidden">Search</span>
         </label>
-        <div class="md-search" data-md-component="search" role="dialog">
-  <label class="md-search__overlay" for="__search"></label>
-  <div class="md-search__inner" role="search">
-    <form class="md-search__form" name="search">
-      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
-      <label class="md-search__icon md-icon" for="__search">
-        
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
-        
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
-      </label>
-      <nav class="md-search__options" aria-label="Search">
-        
-        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
-          
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
-        </button>
-      </nav>
-      
-        <div class="md-search__suggest" data-md-component="search-suggest"></div>
-      
-    </form>
-    <div class="md-search__output">
-      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
-        <div class="md-search-result" data-md-component="search-result">
-          <div class="md-search-result__meta">
-            Initializing search
-          </div>
-          <ol class="md-search-result__list" role="presentation"></ol>
-        </div>
-      </div>
-    </div>
-  </div>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
+  <button type="button" class="md-search__button">
+    Search
+  </button>
 </div>
       
     
-    
-      <div class="md-header__source">
+    <div class="md-header__source">
+      
         <a href="https://github.com/yonesuke/yonesuke.github.io" title="Go to repository" class="md-source" data-md-component="source">
   <div class="md-source__icon md-icon">
     
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
   </div>
   <div class="md-source__repository">
     yonesuke/yonesuke.github.io
   </div>
 </a>
-      </div>
-    
+      
+    </div>
   </nav>
   
     
@@ -198,9 +230,6 @@
       <a href="../../.." class="md-tabs__link">
         
   
-  
-    
-  
   Home
 
       </a>
@@ -216,9 +245,6 @@
     <li class="md-tabs__item">
       <a href="../../../about/" class="md-tabs__link">
         
-  
-  
-    
   
   About
 
@@ -236,9 +262,6 @@
       <a href="../../../research/" class="md-tabs__link">
         
   
-  
-    
-  
   Research
 
       </a>
@@ -254,9 +277,6 @@
     <li class="md-tabs__item">
       <a href="../../../cv.pdf" class="md-tabs__link">
         
-  
-  
-    
   
   CV
 
@@ -274,9 +294,6 @@
       <a href="../../../projects/" class="md-tabs__link">
         
   
-  
-    
-  
   Projects
 
       </a>
@@ -293,9 +310,6 @@
       <a href="../../../teaching/" class="md-tabs__link">
         
   
-  
-    
-  
   Teaching
 
       </a>
@@ -311,13 +325,23 @@
   
   
     
+      
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
     
       <li class="md-tabs__item md-tabs__item--active">
         <a href="../../" class="md-tabs__link">
           
-  
-  
-    
   
   Posts
 
@@ -355,10 +379,10 @@
 
 <nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
-    <a href="../../.." title="Ryosuke Yoneda&#39;s Homepage" class="md-nav__button md-logo" aria-label="Ryosuke Yoneda's Homepage" data-md-component="logo">
+    <a href="../../.." title="Ryosuke Yoneda&#x27;s Homepage" class="md-nav__button md-logo" aria-label="Ryosuke Yoneda's Homepage" data-md-component="logo">
       
   
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 5v16M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg>
 
     </a>
     Ryosuke Yoneda's Homepage
@@ -368,7 +392,7 @@
       <a href="https://github.com/yonesuke/yonesuke.github.io" title="Go to repository" class="md-source" data-md-component="source">
   <div class="md-source__icon md-icon">
     
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
   </div>
   <div class="md-source__repository">
     yonesuke/yonesuke.github.io
@@ -392,8 +416,7 @@
   <span class="md-ellipsis">
     
   
-    Home
-  
+  Home
 
     
   </span>
@@ -419,8 +442,7 @@
   <span class="md-ellipsis">
     
   
-    About
-  
+  About
 
     
   </span>
@@ -446,8 +468,7 @@
   <span class="md-ellipsis">
     
   
-    Research
-  
+  Research
 
     
   </span>
@@ -473,8 +494,7 @@
   <span class="md-ellipsis">
     
   
-    CV
-  
+  CV
 
     
   </span>
@@ -500,8 +520,7 @@
   <span class="md-ellipsis">
     
   
-    Projects
-  
+  Projects
 
     
   </span>
@@ -527,8 +546,7 @@
   <span class="md-ellipsis">
     
   
-    Teaching
-  
+  Teaching
 
     
   </span>
@@ -586,8 +604,7 @@
   <span class="md-ellipsis">
     
   
-    Posts
-  
+  Posts
 
     
   </span>
@@ -603,21 +620,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="true">
-          <label class="md-nav__title" for="__nav_7">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Posts
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="true">
+            <label class="md-nav__title" for="__nav_7">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  Posts
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -663,8 +680,7 @@
   <span class="md-ellipsis">
     
   
-    Archive
-  
+  Archive
 
     
   </span>
@@ -674,23 +690,21 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_7_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_7_2">
-            <span class="md-nav__icon md-icon"></span>
-            
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_7_2_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_7_2">
+              <span class="md-nav__icon md-icon"></span>
+              
   
-    Archive
-  
+  Archive
 
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+                  
   
   
-  
-    
   
   
     <li class="md-nav__item">
@@ -701,8 +715,7 @@
   <span class="md-ellipsis">
     
   
-    2026
-  
+  2026
 
     
   </span>
@@ -713,14 +726,12 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
-  
-    
   
   
     <li class="md-nav__item">
@@ -731,8 +742,7 @@
   <span class="md-ellipsis">
     
   
-    2025
-  
+  2025
 
     
   </span>
@@ -743,14 +753,12 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
-  
-    
   
   
     <li class="md-nav__item">
@@ -761,8 +769,7 @@
   <span class="md-ellipsis">
     
   
-    2024
-  
+  2024
 
     
   </span>
@@ -773,14 +780,12 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
-  
-    
   
   
     <li class="md-nav__item">
@@ -791,8 +796,7 @@
   <span class="md-ellipsis">
     
   
-    2023
-  
+  2023
 
     
   </span>
@@ -803,14 +807,12 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
-  
-    
   
   
     <li class="md-nav__item">
@@ -821,8 +823,7 @@
   <span class="md-ellipsis">
     
   
-    2022
-  
+  2022
 
     
   </span>
@@ -833,14 +834,12 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
-  
-    
   
   
     <li class="md-nav__item">
@@ -851,8 +850,7 @@
   <span class="md-ellipsis">
     
   
-    2021
-  
+  2021
 
     
   </span>
@@ -863,18 +861,19 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
     
@@ -968,8 +967,7 @@
   <span class="md-ellipsis">
     
   
-    Categories
-  
+  Categories
 
     
   </span>
@@ -979,23 +977,21 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_7_3_label" aria-expanded="true">
-          <label class="md-nav__title" for="__nav_7_3">
-            <span class="md-nav__icon md-icon"></span>
-            
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_7_3_label" aria-expanded="true">
+            <label class="md-nav__title" for="__nav_7_3">
+              <span class="md-nav__icon md-icon"></span>
+              
   
-    Categories
-  
+  Categories
 
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+                  
   
   
-  
-    
   
   
     <li class="md-nav__item">
@@ -1006,8 +1002,7 @@
   <span class="md-ellipsis">
     
   
-    AI
-  
+  AI
 
     
   </span>
@@ -1018,14 +1013,12 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
-  
-    
   
   
     <li class="md-nav__item">
@@ -1036,8 +1029,7 @@
   <span class="md-ellipsis">
     
   
-    Analysis
-  
+  Analysis
 
     
   </span>
@@ -1048,14 +1040,12 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
-  
-    
   
   
     <li class="md-nav__item">
@@ -1066,8 +1056,7 @@
   <span class="md-ellipsis">
     
   
-    Baseball
-  
+  Baseball
 
     
   </span>
@@ -1078,14 +1067,12 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
-  
-    
   
   
     <li class="md-nav__item">
@@ -1096,8 +1083,7 @@
   <span class="md-ellipsis">
     
   
-    C++
-  
+  C++
 
     
   </span>
@@ -1108,14 +1094,12 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
-  
-    
   
   
     <li class="md-nav__item">
@@ -1126,8 +1110,7 @@
   <span class="md-ellipsis">
     
   
-    Computational Fluid Dynamics
-  
+  Computational Fluid Dynamics
 
     
   </span>
@@ -1138,14 +1121,12 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
-  
-    
   
   
     <li class="md-nav__item">
@@ -1156,8 +1137,7 @@
   <span class="md-ellipsis">
     
   
-    Cryptography
-  
+  Cryptography
 
     
   </span>
@@ -1168,14 +1148,12 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
-  
-    
   
   
     <li class="md-nav__item">
@@ -1186,8 +1164,7 @@
   <span class="md-ellipsis">
     
   
-    Data Science
-  
+  Data Science
 
     
   </span>
@@ -1198,14 +1175,12 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
-  
-    
   
   
     <li class="md-nav__item">
@@ -1216,8 +1191,7 @@
   <span class="md-ellipsis">
     
   
-    Diary
-  
+  Diary
 
     
   </span>
@@ -1228,14 +1202,12 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
-  
-    
   
   
     <li class="md-nav__item">
@@ -1246,8 +1218,7 @@
   <span class="md-ellipsis">
     
   
-    Differential Equation
-  
+  Differential Equation
 
     
   </span>
@@ -1258,14 +1229,12 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
-  
-    
   
   
     <li class="md-nav__item">
@@ -1276,8 +1245,7 @@
   <span class="md-ellipsis">
     
   
-    Finance
-  
+  Finance
 
     
   </span>
@@ -1288,14 +1256,12 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
-  
-    
   
   
     <li class="md-nav__item">
@@ -1306,8 +1272,7 @@
   <span class="md-ellipsis">
     
   
-    Gaussian Process
-  
+  Gaussian Process
 
     
   </span>
@@ -1318,14 +1283,12 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
-  
-    
   
   
     <li class="md-nav__item">
@@ -1336,8 +1299,7 @@
   <span class="md-ellipsis">
     
   
-    Graph Theory
-  
+  Graph Theory
 
     
   </span>
@@ -1348,14 +1310,12 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
-  
-    
   
   
     <li class="md-nav__item">
@@ -1366,8 +1326,7 @@
   <span class="md-ellipsis">
     
   
-    JAX
-  
+  JAX
 
     
   </span>
@@ -1378,14 +1337,12 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
-  
-    
   
   
     <li class="md-nav__item">
@@ -1396,8 +1353,7 @@
   <span class="md-ellipsis">
     
   
-    Julia
-  
+  Julia
 
     
   </span>
@@ -1408,14 +1364,12 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
-  
-    
   
   
     <li class="md-nav__item">
@@ -1426,8 +1380,7 @@
   <span class="md-ellipsis">
     
   
-    LaTeX
-  
+  LaTeX
 
     
   </span>
@@ -1438,14 +1391,12 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
-  
-    
   
   
     <li class="md-nav__item">
@@ -1456,8 +1407,7 @@
   <span class="md-ellipsis">
     
   
-    Linear Algebra
-  
+  Linear Algebra
 
     
   </span>
@@ -1468,14 +1418,12 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
-  
-    
   
   
     <li class="md-nav__item">
@@ -1486,8 +1434,7 @@
   <span class="md-ellipsis">
     
   
-    Machine Learning
-  
+  Machine Learning
 
     
   </span>
@@ -1498,14 +1445,12 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
-  
-    
   
   
     <li class="md-nav__item">
@@ -1516,8 +1461,7 @@
   <span class="md-ellipsis">
     
   
-    Mathematics
-  
+  Mathematics
 
     
   </span>
@@ -1528,14 +1472,12 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
-  
-    
   
   
     <li class="md-nav__item">
@@ -1546,8 +1488,7 @@
   <span class="md-ellipsis">
     
   
-    Measure Theory
-  
+  Measure Theory
 
     
   </span>
@@ -1558,14 +1499,12 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
-  
-    
   
   
     <li class="md-nav__item">
@@ -1576,8 +1515,7 @@
   <span class="md-ellipsis">
     
   
-    Neovim
-  
+  Neovim
 
     
   </span>
@@ -1588,14 +1526,12 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
-  
-    
   
   
     <li class="md-nav__item">
@@ -1606,8 +1542,7 @@
   <span class="md-ellipsis">
     
   
-    Numerical Simulation
-  
+  Numerical Simulation
 
     
   </span>
@@ -1618,14 +1553,12 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
-  
-    
   
   
     <li class="md-nav__item">
@@ -1636,8 +1569,7 @@
   <span class="md-ellipsis">
     
   
-    Physics
-  
+  Physics
 
     
   </span>
@@ -1648,23 +1580,19 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
     
   
-  
-    
-      
-    
   
   
     <li class="md-nav__item md-nav__item--active">
       
-      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
       
       
         
@@ -1677,8 +1605,7 @@
   <span class="md-ellipsis">
     
   
-    Probability
-  
+  Probability
 
     
   </span>
@@ -1688,15 +1615,14 @@
           <span class="md-nav__icon md-icon"></span>
         </label>
       
-      <a href="./" class="md-nav__link md-nav__link--active">
+      <a href="././" class="md-nav__link md-nav__link--active">
         
   
   
   <span class="md-ellipsis">
     
   
-    Probability
-  
+  Probability
 
     
   </span>
@@ -1707,7 +1633,8 @@
       
         
 
-<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
   
   
   
@@ -1716,49 +1643,49 @@
   
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
-      Table of contents
+      On this page
     </label>
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#_1" class="md-nav__link">
+  <a href="../../random_mst/" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         ランダムグラフ上の最小全域木
-      
+      </span>
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#uniform-ratio-distribution-and-pi" class="md-nav__link">
+  <a href="../../uniform_ratio_pi/" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Uniform ratio distribution and pi
-      
+      </span>
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#_1" class="md-nav__link">
+  <a href="../../stable_simulations/" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         安定分布に従うノイズの生成方法
-      
+      </span>
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#kl" class="md-nav__link">
+  <a href="../../kl_gaussian/" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         多変量正規分布間のKL距離
-      
+      </span>
     </span>
   </a>
   
@@ -1771,14 +1698,12 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
-  
-    
   
   
     <li class="md-nav__item">
@@ -1789,8 +1714,7 @@
   <span class="md-ellipsis">
     
   
-    Python
-  
+  Python
 
     
   </span>
@@ -1801,14 +1725,12 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
-  
-    
   
   
     <li class="md-nav__item">
@@ -1819,8 +1741,7 @@
   <span class="md-ellipsis">
     
   
-    Recommendation Systems
-  
+  Recommendation Systems
 
     
   </span>
@@ -1831,14 +1752,12 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
-  
-    
   
   
     <li class="md-nav__item">
@@ -1849,8 +1768,7 @@
   <span class="md-ellipsis">
     
   
-    Stochastic Process
-  
+  Stochastic Process
 
     
   </span>
@@ -1861,14 +1779,12 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
-  
-    
   
   
     <li class="md-nav__item">
@@ -1879,8 +1795,7 @@
   <span class="md-ellipsis">
     
   
-    Text Editor
-  
+  Text Editor
 
     
   </span>
@@ -1891,14 +1806,12 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
-  
-    
   
   
     <li class="md-nav__item">
@@ -1909,8 +1822,7 @@
   <span class="md-ellipsis">
     
   
-    Topology
-  
+  Topology
 
     
   </span>
@@ -1921,14 +1833,12 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
-  
-    
   
   
     <li class="md-nav__item">
@@ -1939,8 +1849,7 @@
   <span class="md-ellipsis">
     
   
-    推薦システム実践入門
-  
+  推薦システム実践入門
 
     
   </span>
@@ -1951,18 +1860,20 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
@@ -1978,10 +1889,24 @@
               
               <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
                 <div class="md-sidebar__scrollwrap">
+                  
+                    
+                    
+                    
+                      
+                    
+                    
+                      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+                      <div class="md-sidebar-button__wrapper">
+                        <label class="md-sidebar-button" for="__toc"></label>
+                      </div>
+                    
+                  
                   <div class="md-sidebar__inner">
                     
 
-<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
   
   
   
@@ -1990,49 +1915,49 @@
   
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
-      Table of contents
+      On this page
     </label>
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#_1" class="md-nav__link">
+  <a href="../../random_mst/" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         ランダムグラフ上の最小全域木
-      
+      </span>
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#uniform-ratio-distribution-and-pi" class="md-nav__link">
+  <a href="../../uniform_ratio_pi/" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Uniform ratio distribution and pi
-      
+      </span>
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#_1" class="md-nav__link">
+  <a href="../../stable_simulations/" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         安定分布に従うノイズの生成方法
-      
+      </span>
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#kl" class="md-nav__link">
+  <a href="../../kl_gaussian/" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         多変量正規分布間のKL距離
-      
+      </span>
     </span>
   </a>
   
@@ -2050,7 +1975,8 @@
   <div class="md-content" data-md-component="content">
     <div class="md-content__inner">
       <header class="md-typeset">
-        <h1 id="probability">Probability<a class="headerlink" href="#probability" title="Permanent link">¶</a></h1>
+        <a id="__skip" tabindex="-1"></a>
+        <h1 id="probability">Probability<a class="headerlink" href="#probability" title="Permanent link">&para;</a></h1>
       </header>
       
         <article class="md-post md-post--excerpt">
@@ -2073,7 +1999,7 @@
             in
             
               <a href="../mathematics/" class="md-meta__link">Mathematics</a>, 
-              <a href="./" class="md-meta__link">Probability</a>, 
+              <a href="././" class="md-meta__link">Probability</a>, 
               <a href="../c/" class="md-meta__link">C++</a></li>
         
         
@@ -2090,7 +2016,7 @@
     </div>
   </header>
   <div class="md-post__content md-typeset">
-    <h2 id="_1"><a class="toclink" href="../../random_mst/">ランダムグラフ上の最小全域木</a></h2>
+    <h2 id=""><a class="toclink" href="../../random_mst/">ランダムグラフ上の最小全域木</a></h2>
 <p>集中不等式に関する勉強をしている中でランダムグラフの最小全域木の重み和の期待値が頂点数無限の極限で<span class="arithmatex">\(\zeta(3)\)</span>に収束するという驚異的な定理を目にしました。
 今回はその定理をかんたんに紹介したいと思います。</p>
 
@@ -2125,7 +2051,7 @@
             in
             
               <a href="../mathematics/" class="md-meta__link">Mathematics</a>, 
-              <a href="./" class="md-meta__link">Probability</a></li>
+              <a href="././" class="md-meta__link">Probability</a></li>
         
         
           
@@ -2179,7 +2105,7 @@
             in
             
               <a href="../mathematics/" class="md-meta__link">Mathematics</a>, 
-              <a href="./" class="md-meta__link">Probability</a></li>
+              <a href="././" class="md-meta__link">Probability</a></li>
         
         
           
@@ -2195,7 +2121,7 @@
     </div>
   </header>
   <div class="md-post__content md-typeset">
-    <h2 id="_1"><a class="toclink" href="../../stable_simulations/">安定分布に従うノイズの生成方法</a></h2>
+    <h2 id=""><a class="toclink" href="../../stable_simulations/">安定分布に従うノイズの生成方法</a></h2>
 <p>安定分布に従うノイズの生成方法について簡単にまとめておきます。
 ここでは代表的なWeronの方法を用います。</p>
 
@@ -2230,7 +2156,7 @@
             in
             
               <a href="../mathematics/" class="md-meta__link">Mathematics</a>, 
-              <a href="./" class="md-meta__link">Probability</a></li>
+              <a href="././" class="md-meta__link">Probability</a></li>
         
         
           
@@ -2263,12 +2189,6 @@
       
         
           
-
-
-
-<nav class="md-pagination">
-  
-</nav>
         
       
     </div>
@@ -2280,7 +2200,7 @@
         
           <button type="button" class="md-top md-icon" data-md-component="top" hidden>
   
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-circle-arrow-up" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m16 12-4-4-4 4M12 16V8"/></svg>
   Back to top
 </button>
         
@@ -2298,8 +2218,8 @@
   
   
     Made with
-    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
-      Material for MkDocs
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
     </a>
   
 </div>
@@ -2315,7 +2235,7 @@
       
     
     <a href="https://yonesuke.github.io/" target="_blank" rel="noopener" title="yonesuke.github.io" class="md-social__link">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M234.2 8.6c12.3-11.4 31.3-11.4 43.5 0L368 92.3V80c0-17.7 14.3-32 32-32h32c17.7 0 32 14.3 32 32v101.5l37.8 35.1c9.6 9 12.8 22.9 8 35.1S493.2 272 480 272h-16v176c0 35.3-28.7 64-64 64H112c-35.3 0-64-28.7-64-64V272H32c-13.2 0-25-8.1-29.8-20.3s-1.6-26.2 8-35.1zM240 320c-26.5 0-48 21.5-48 48v96h128v-96c0-26.5-21.5-48-48-48z"/></svg>
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M234.2 8.6c12.3-11.4 31.3-11.4 43.5 0L368 92.3V80c0-17.7 14.3-32 32-32h32c17.7 0 32 14.3 32 32v101.5l37.8 35.1c9.6 9 12.8 22.9 8 35.1S493.2 272 480 272h-16v176c0 35.3-28.7 64-64 64H112c-35.3 0-64-28.7-64-64V272H32c-13.2 0-25-8.1-29.8-20.3s-1.6-26.2 8-35.1zM240 320c-26.5 0-48 21.5-48 48v96h128v-96c0-26.5-21.5-48-48-48z"/></svg>
     </a>
   
     
@@ -2323,7 +2243,7 @@
     
     
     <a href="mailto:yonedakyoto@gmail.com" target="_blank" rel="noopener" title="" class="md-social__link">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M536.4-26.3c9.8-3.5 20.6-1 28 6.3s9.8 18.2 6.3 28l-178 496.9c-5 13.9-18.1 23.1-32.8 23.1-14.2 0-27-8.6-32.3-21.7l-64.2-158c-4.5-11-2.5-23.6 5.2-32.6l94.5-112.4c5.1-6.1 4.7-15-.9-20.6s-14.6-6-20.6-.9l-112.4 94.3c-9.1 7.6-21.6 9.6-32.6 5.2L38.1 216.8c-13.1-5.3-21.7-18.1-21.7-32.3 0-14.7 9.2-27.8 23.1-32.8z"/></svg>
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M536.4-26.3c9.8-3.5 20.6-1 28 6.3s9.8 18.2 6.3 28l-178 496.9c-5 13.9-18.1 23.1-32.8 23.1-14.2 0-27-8.6-32.3-21.7l-64.2-158c-4.5-11-2.5-23.6 5.2-32.6l94.5-112.4c5.1-6.1 4.7-15-.9-20.6s-14.6-6-20.6-.9l-112.4 94.3c-9.1 7.6-21.6 9.6-32.6 5.2L38.1 216.8c-13.1-5.3-21.7-18.1-21.7-32.3 0-14.7 9.2-27.8 23.1-32.8z"/></svg>
     </a>
   
     
@@ -2334,7 +2254,7 @@
       
     
     <a href="https://github.com/yonesuke" target="_blank" rel="noopener" title="github.com" class="md-social__link">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M216.5 362.5c-66-8-112.5-55.5-112.5-117 0-25 9-52 24-70-6.5-16.5-5.5-51.5 2-66 20-2.5 47 8 63 22.5 19-6 39-9 63.5-9s44.5 3 62.5 8.5c15.5-14 43-24.5 63-22 7 13.5 8 48.5 1.5 65.5 16 19 24.5 44.5 24.5 70.5 0 61.5-46.5 108-113.5 116.5 17 11 28.5 35 28.5 62.5v52c0 15 12.5 23.5 27.5 17.5C441 459.5 512 369 512 257 512 115.5 397 0 255.5 0S0 115.5 0 257c0 111 70.5 203 165.5 237.5 13.5 5 26.5-4 26.5-17.5v-40c-7 3-16 5-24 5-33 0-52.5-18-66.5-51.5-5.5-13.5-11.5-21.5-23-23-6-.5-8-3-8-6 0-6 10-10.5 20-10.5 14.5 0 27 9 40 27.5 10 14.5 20.5 21 33 21s20.5-4.5 32-16c8.5-8.5 15-16 21-21"/></svg>
     </a>
   
     
@@ -2345,7 +2265,7 @@
       
     
     <a href="https://twitter.com/yonesuke1729" target="_blank" rel="noopener" title="twitter.com" class="md-social__link">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M357.2 48h70.6L273.6 224.2 455 464H313L201.7 318.6 74.5 464H3.8l164.9-188.5L-5.2 48h145.6l100.5 132.9zm-24.8 373.8h39.1L119.1 88h-42z"/></svg>
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M357.2 48h70.6L273.6 224.2 455 464H313L201.7 318.6 74.5 464H3.8l164.9-188.5L-5.2 48h145.6l100.5 132.9zm-24.8 373.8h39.1L119.1 88h-42z"/></svg>
     </a>
   
     
@@ -2356,7 +2276,7 @@
       
     
     <a href="https://scholar.google.com/citations?user=XN3JxqIAAAAJ" target="_blank" rel="noopener" title="scholar.google.com" class="md-social__link">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M390.9 298.5s0 .1.1.1c9.2 19.4 14.4 41.1 14.4 64C405.3 445.1 338.5 512 256 512s-149.3-66.9-149.3-149.3c0-22.9 5.2-44.6 14.4-64 1.7-3.6 3.6-7.2 5.6-10.7q6.6-11.4 15-21.3c27.4-32.6 68.5-53.3 114.4-53.3 33.6 0 64.6 11.1 89.6 29.9 9.1 6.9 17.4 14.7 24.8 23.5 5.6 6.6 10.6 13.8 15 21.3 2 3.4 3.8 7 5.5 10.5zm26.4-18.8c-30.1-58.4-91-98.4-161.3-98.4s-131.2 40-161.3 98.4L0 202.7 256 0l256 202.7-94.7 77.1z"/></svg>
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M390.9 298.5s0 .1.1.1c9.2 19.4 14.4 41.1 14.4 64C405.3 445.1 338.5 512 256 512s-149.3-66.9-149.3-149.3c0-22.9 5.2-44.6 14.4-64 1.7-3.6 3.6-7.2 5.6-10.7q6.6-11.4 15-21.3c27.4-32.6 68.5-53.3 114.4-53.3 33.6 0 64.6 11.1 89.6 29.9 9.1 6.9 17.4 14.7 24.8 23.5 5.6 6.6 10.6 13.8 15 21.3 2 3.4 3.8 7 5.5 10.5zm26.4-18.8c-30.1-58.4-91-98.4-161.3-98.4s-131.2 40-161.3 98.4L0 202.7 256 0l256 202.7-94.7 77.1z"/></svg>
     </a>
   
 </div>
@@ -2366,20 +2286,26 @@
 </footer>
       
     </div>
-    <div class="md-dialog" data-md-component="dialog">
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
       <div class="md-dialog__inner md-typeset"></div>
     </div>
     
-      <div class="md-progress" data-md-component="progress" role="progressbar"></div>
+      
+<div class="md-progress" data-md-component="progress" role="progressbar" aria-label="Loading"></div>
     
     
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.top", "navigation.sections", "content.action.edit", "content.action.view", "content.code.annotate", "content.code.copy", "search.suggest", "search.highlight", "navigation.indexes", "navigation.instant", "navigation.instant.progress", "navigation.tracking", "toc.follow"], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"../../..","features":["navigation.tabs","navigation.tabs.sticky","navigation.top","navigation.sections","content.action.edit","content.action.view","content.code.annotate","content.code.copy","search.highlight","navigation.indexes","navigation.instant","navigation.instant.progress","navigation.tracking","toc.follow"],"redirect":null,"search":"../../../assets/javascripts/workers/search.719e0d91.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
     
     
-      <script src="../../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      <script src="../../../assets/javascripts/bundle.3509a7a6.min.js"></script>
+      
       
         <script src="../../../javascripts/katex.js"></script>
       
